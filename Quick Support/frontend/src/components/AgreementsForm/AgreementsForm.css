@@ -1,0 +1,30 @@
+.agreement{
+  
+    margin: auto;
+    padding-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px #00000015;
+    
+    
+
+}
+.p-heading{
+    color: red;
+    font-size: 40px;
+    padding: 40px;
+    font-weight: bold;
+
+
+}
+.agreement-details{
+padding: 30px;
+font-size: 20px;
+text-align: justify;
+color: rgb(10, 87, 171);
+}
+.agreement-details p{
+    margin-bottom: 30px;
+    color: black;
+    font-size: 15px;
+    color: grey;
+}
